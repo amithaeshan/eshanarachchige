@@ -1,0 +1,53 @@
+eshan-speaking/
+│
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
+│
+├── public/
+│   ├── images/
+│   │    ├── eshan.jpg
+│   │    ├── hero.jpg
+│   │    ├── book.png
+│   │    └── logo.svg
+│   │
+│   ├── favicon.ico
+│   ├── robots.txt
+│   └── sitemap.xml
+│
+├── src/
+│   ├── components/
+│   │
+│   │   Navbar.astro
+│   │   Hero.astro
+│   │   About.astro
+│   │   Timeline.astro
+│   │   Services.astro
+│   │   Portfolio.astro
+│   │   Book.astro
+│   │   Testimonials.astro
+│   │   Contact.astro
+│   │   Footer.astro
+│   │
+│   ├── layouts/
+│   │      Layout.astro
+│   │
+│   ├── pages/
+│   │      index.astro
+│   │      about.astro
+│   │      speaking.astro
+│   │      workshops.astro
+│   │      portfolio.astro
+│   │      book.astro
+│   │      blog.astro
+│   │      contact.astro
+│   │
+│   └── styles/
+│         global.css
+│
+├── astro.config.mjs
+├── package.json
+├── tailwind.config.mjs
+├── tsconfig.json
+├── README.md
+└── LICENSE
